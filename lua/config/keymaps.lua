@@ -6,6 +6,3 @@
 vim.keymap.set("t", "<Esc><Esc>", "<C-\\><C-n>", {
   desc = "Exit terminal mode",
 })
-
--- Open diagnostic float when linter warnings fall off the screen
-vim.keymap.set("n", "<Leader>dd", vim.diagnostic.open_float, { desc = "Open diagnostic float" })
